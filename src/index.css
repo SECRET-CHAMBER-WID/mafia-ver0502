@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    @apply bg-black text-white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    font-family:
+      "Pretendard Variable",
+      "Pretendard",
+      -apple-system,
+      BlinkMacSystemFont,
+      system-ui,
+      sans-serif;
+  }
+  input,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, monospace !important;
+  }
+
+  /* Sequential entrance animation for child elements */
+  .stagger > *:nth-child(1) {
+    animation-delay: 0.05s;
+  }
+  .stagger > *:nth-child(2) {
+    animation-delay: 0.12s;
+  }
+  .stagger > *:nth-child(3) {
+    animation-delay: 0.2s;
+  }
+  .stagger > *:nth-child(4) {
+    animation-delay: 0.28s;
+  }
+  .stagger > *:nth-child(5) {
+    animation-delay: 0.36s;
+  }
+  .stagger > *:nth-child(6) {
+    animation-delay: 0.44s;
+  }
+  .stagger > *:nth-child(7) {
+    animation-delay: 0.52s;
+  }
+  .stagger > *:nth-child(8) {
+    animation-delay: 0.6s;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 4px;
+  }
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 2px;
+  }
+
+  /* Aliases that match the original code's anim-* class names */
+  .anim-fade-up {
+    animation: fadeUp 0.5s ease-out forwards;
+    opacity: 0;
+  }
+  .anim-fade-in {
+    animation: fadeIn 0.6s ease-out forwards;
+  }
+  .anim-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+  .anim-glitch {
+    animation: glitch 0.3s ease-in-out;
+  }
+  .anim-pulse-glow {
+    animation: pulse-glow 2.5s ease-in-out infinite;
+  }
+  .anim-danger-glow {
+    animation: danger-glow 2s ease-in-out infinite;
+  }
+  .anim-blink {
+    animation: blink 1s steps(2) infinite;
+  }
+  .anim-timer-pulse {
+    animation: timer-pulse 1s ease-in-out infinite;
+  }
+}
